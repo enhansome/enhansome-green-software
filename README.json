@@ -41,7 +41,7 @@
                     "language": "Shell",
                     "license": "MIT",
                     "last_commit": "2026-11-23T17:28:03Z",
-                    "open_issues": 0,
+                    "open_issues": 2,
                     "owner": "gwittebolle",
                     "repo": "claude-carbon",
                     "stars": 256,
@@ -415,7 +415,7 @@
                     "open_issues": 3,
                     "owner": "fvaleye",
                     "repo": "tracarbon",
-                    "stars": 111,
+                    "stars": 110,
                     "topics": [
                       "carbon-footprint",
                       "electricity-consumption",
@@ -963,7 +963,7 @@
                     "open_issues": 78,
                     "owner": "sustainable-computing-io",
                     "repo": "kepler",
-                    "stars": 1605,
+                    "stars": 1607,
                     "topics": [
                       "cloud-native-computing-foundation",
                       "cost-optimization",
@@ -1447,8 +1447,8 @@
                     "id": 1154545762,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T01:04:54Z",
-                    "open_issues": 7,
+                    "last_commit": "2026-11-28T09:27:01Z",
+                    "open_issues": 0,
                     "owner": "CometWeb-io",
                     "repo": "Carbon-Badge",
                     "stars": 1,
@@ -1531,10 +1531,10 @@
                 "language": "Python",
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-26T15:49:03Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "QuesmaOrg",
                 "repo": "awesome-ai-tokenomics",
-                "stars": 223,
+                "stars": 224,
                 "topics": [
                   "agentic-coding",
                   "ai",
@@ -1570,7 +1570,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:45:30.918Z",
+    "last_updated": "2026-11-29T00:12:20.913Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
