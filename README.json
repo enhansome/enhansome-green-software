@@ -960,7 +960,7 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T19:08:09Z",
-                    "open_issues": 78,
+                    "open_issues": 80,
                     "owner": "sustainable-computing-io",
                     "repo": "kepler",
                     "stars": 1607,
@@ -1368,7 +1368,7 @@
                     "language": "JavaScript",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-17T03:49:53Z",
-                    "open_issues": 30,
+                    "open_issues": 32,
                     "owner": "thegreenwebfoundation",
                     "repo": "co2.js",
                     "stars": 499,
@@ -1570,7 +1570,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:12:20.913Z",
+    "last_updated": "2026-11-30T01:02:08.729Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
@@ -1579,7 +1579,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "last_commit": "2026-11-01T03:42:06Z",
-      "open_issues": 12,
+      "open_issues": 13,
       "owner": "Green-Software-Foundation",
       "repo": "awesome-green-software",
       "stars": 700,
